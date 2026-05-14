@@ -1,0 +1,13 @@
+Importer Log Report
+Project : Netduino3Wifi_13ma216.PrjPcb
+
+Section : Document - C:\Users\Docker\Downloads\Netduino_Hardware-main-converted\N3_WiFi\Cadence\Netduino3Wifi_13ma216.alg
+    Section : Load Messages
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:6418 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:6419 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:6420 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:6421 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:6422 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:6423 1
+    EndSection
+EndSection
